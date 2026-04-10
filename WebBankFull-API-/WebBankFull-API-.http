@@ -1,0 +1,6 @@
+@WebBankFull_API__HostAddress = http://localhost:5283
+
+GET {{WebBankFull_API__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
